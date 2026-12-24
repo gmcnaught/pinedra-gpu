@@ -25,6 +25,12 @@ documentation or examples too, so a number always names one SDK. The core has it
 listed in each release's `VERSIONS` (a new core comes with a new driver version). The driver is
 still at 0.5: version 1.0.0 is the one that freezes `pinedra.h`.
 
+## Not released yet
+
+- **SDL2 on Pinedra GPU SPEC VR2:** a program that draws with that core by itself gets its window, keyboard, mouse,
+  controllers and sound from SDL. Before, SDL knew the GL core and the ES2 core alone. There is no OpenGL on that core,
+  and SDL says so when it is asked for one.
+
 ## 0.5.86 (2026-12-26)
 
 A new core, 1.7.0, and the driver for it. The driver also runs on the older cores, where it does what 0.5.85
